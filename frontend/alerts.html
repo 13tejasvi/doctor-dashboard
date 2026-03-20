@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Alerts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>SANKARA eyecare</h2>
+    <ul>
+      <li onclick="go('index.html')">Dashboard</li>
+      <li onclick="go('patients.html')">Patients</li>
+      <li onclick="go('analytics.html')">Analytics</li>
+      <li class="active">Alerts</li>
+      <li onclick="go('reports.html')">Reports</li>
+      <li onclick="go('settings.html')">Settings</li>
+    </ul>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <h1>Alerts & Notifications</h1>
+    <p style="color:#64748b;">3 active alerts requiring attention</p>
+
+    <!-- Filters -->
+    <div class="filter-bar">
+      <span>Filters:</span>
+
+      <label>Priority:</label>
+      <select>
+        <option>All</option>
+        <option>High</option>
+        <option>Medium</option>
+      </select>
+
+      <label>Status:</label>
+      <select>
+        <option>All</option>
+        <option>Active</option>
+        <option>Acknowledged</option>
+      </select>
+    </div>
+
+    <!-- Alerts Grid -->
+    <div class="alerts-grid">
+
+      <!-- CARD 1 -->
+      <div class="alert-card high">
+        <div class="alert-header">
+
+          <div class="alert-left">
+            <div class="icon">⚠️</div>
+            <div>
+              <h3>Anil Mehta</h3>
+              <p>Missed 2 consecutive doses</p>
+              <small>Today, 2:30 PM</small>
+            </div>
+          </div>
+
+          <span class="badge high">High</span>
+        </div>
+
+        <div class="actions">
+          <button class="ack">Acknowledge</button>
+          <button class="view">View Patient</button>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="alert-card medium">
+        <div class="alert-header">
+
+          <div class="alert-left">
+            <div class="icon">⚠️</div>
+            <div>
+              <h3>Priya Patel</h3>
+              <p>Missed morning dose</p>
+              <small>Today, 8:30 AM</small>
+            </div>
+          </div>
+
+          <span class="badge medium">Medium</span>
+        </div>
+
+        <div class="actions">
+          <button class="ack">Acknowledge</button>
+          <button class="view">View Patient</button>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="alert-card high">
+        <div class="alert-header">
+
+          <div class="alert-left">
+            <div class="icon">⚠️</div>
+            <div>
+              <h3>Anil Mehta</h3>
+              <p>Device offline - Low battery</p>
+              <small>Today, 12:00 PM</small>
+            </div>
+          </div>
+
+          <span class="badge high">High</span>
+        </div>
+
+        <div class="actions">
+          <button class="ack">Acknowledge</button>
+          <button class="view">View Patient</button>
+        </div>
+      </div>
+
+      <!-- CARD 4 (ACKNOWLEDGED) -->
+      <div class="alert-card done">
+        <div class="alert-header">
+
+          <div class="alert-left">
+            <div class="icon done-icon">✔</div>
+            <div>
+              <h3>Lakshmi Iyer</h3>
+              <p>Adherence below 70%</p>
+              <small>Yesterday, 11:45 PM</small>
+            </div>
+          </div>
+
+          <span class="badge medium">Medium</span>
+        </div>
+
+        <div class="actions">
+          <button class="view full">View Patient</button>
+        </div>
+
+        <p class="acknowledged">✔ Acknowledged</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

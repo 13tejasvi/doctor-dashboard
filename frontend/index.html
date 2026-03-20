@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>SANKARA eyecare</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li onclick="go('patients.html')">Patients</li>
+      <li onclick="go('analytics.html')">Analytics</li>
+      <li onclick="go('alerts.html')">Alerts</li>
+      <li onclick="go('reports.html')">Reports</li>
+      <li onclick="go('settings.html')">Settings</li>
+    </ul>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Header -->
+    <div class="topbar">
+      <h1>Dashboard</h1>
+      <input type="text" placeholder="Search..." />
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="cards">
+
+      <div class="card blue">
+        <p>Total Patients</p>
+        <h2>6</h2>
+      </div>
+
+      <div class="card green">
+        <p>Avg Adherence</p>
+        <h2>84%</h2>
+      </div>
+
+      <div class="card red">
+        <p>Critical Alerts</p>
+        <h2>3</h2>
+      </div>
+
+      <div class="card purple">
+        <p>Appointments Today</p>
+        <h2>12</h2>
+      </div>
+
+    </div>
+
+    <!-- Main Sections -->
+    <div class="dashboard-grid">
+
+      <!-- Recent Patients -->
+      <div class="dashboard-box">
+        <h3>Recent Patients</h3>
+
+        <ul class="list">
+          <li>
+            Rajesh Kumar <span class="green">95%</span>
+          </li>
+          <li>
+            Priya Patel <span class="orange">78%</span>
+          </li>
+          <li>
+            Anil Mehta <span class="red">45%</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Alerts Summary -->
+      <div class="dashboard-box">
+        <h3>Recent Alerts</h3>
+
+        <ul class="list">
+          <li>⚠️ Missed doses (Anil)</li>
+          <li>⚠️ Low adherence (Lakshmi)</li>
+          <li>⚠️ Device offline</li>
+        </ul>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="dashboard-box full">
+        <h3>Quick Actions</h3>
+
+        <button onclick="go('patients.html')"> Add Patient</button>
+        <button onclick="go('alerts.html')">View Alerts</button>
+        <button onclick="go('reports.html')">Generate Report</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
